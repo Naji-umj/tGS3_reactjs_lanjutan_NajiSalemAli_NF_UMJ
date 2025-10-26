@@ -1,0 +1,7 @@
+:root { --pad: 24px; }
+body { background:#f7f8fa; }
+.navbar-brand { font-weight:700; }
+.card { box-shadow: 0 4px 18px rgba(0,0,0,.06); border:none; }
+.table thead th { background:#f0f2f5; }
+.small-muted { font-size:.9rem; color:#6c757d }
+.badge-pill { border-radius: 999px; }
